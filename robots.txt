@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://birlikmobilyausak.github.io/sitemap.xml
